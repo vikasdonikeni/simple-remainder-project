@@ -1,0 +1,38 @@
+id,title,description,category,priority,status,dynamic_status,due_date,days_remaining,created_at,completed_at
+ACAD-01,Submit Machine Learning Final Project,Upload Jupyter notebook and 10-page final report to Canvas portal.,Academic,Urgent,Pending,Upcoming,2026-11-25 23:59,2.39,2026-11-23 14:39:14,
+ACAD-02,Read Operating Systems Chapter 7,Virtual memory paging algorithms and thrashing mitigation.,Academic,Medium,Pending,Upcoming,2026-11-27 18:00,4.14,2026-11-23 14:39:14,
+ACAD-03,CS201 Lab Report 3 Submission,Data structures benchmark writeup on AVL tree rotations.,Academic,High,Pending,Overdue,2026-11-21 23:59,-1.61,2026-11-23 14:39:14,
+ACAD-04,Register for Spring Semester Courses,Consult academic advisor and confirm credit load clearance.,Academic,High,Pending,Future,2026-12-03 12:00,9.89,2026-11-23 14:39:14,
+ACAD-05,Peer Review Research Paper Draft,Submit annotated feedback on distributed systems consensus protocol.,Academic,Urgent,Pending,Due Today,2026-11-23 20:00,0.22,2026-11-23 14:39:14,
+ACAD-06,Physics Lab Midterm Exam,Covers thermodynamics and wave optics. Review formulas.,Academic,High,Completed,Completed,2026-11-18 14:00,-5.03,2026-11-23 14:39:14,2026-11-18 14:39:14
+WORK-01,Sprint Planning Meeting,Review backlog stories and estimate points for Sprint 24.,Work,High,Pending,Upcoming,2026-11-24 10:00,0.8,2026-11-23 14:39:14,
+WORK-02,Deploy API Hotfix to Production,Patch CVE token expiration race condition in auth service.,Work,Urgent,Pending,Due Today,2026-11-23 16:30,0.08,2026-11-23 14:39:14,
+WORK-03,Client Status Presentation,Deliver Q4 performance summary deck to enterprise stakeholders.,Work,High,Pending,Upcoming,2026-11-28 15:00,5.01,2026-11-23 14:39:14,
+WORK-04,Architecture Decision Record (ADR) Review,Document event-driven migration architecture using Kafka.,Work,Medium,Pending,Overdue,2026-11-22 18:00,-0.86,2026-11-23 14:39:14,
+WORK-05,Submit Weekly Timesheet,Log billable hours across engineering and client sprint boards.,Work,Low,Pending,Upcoming,2026-11-26 17:00,3.1,2026-11-23 14:39:14,
+WORK-06,Renew AWS Cloud Certification,Solutions Architect Associate recertification exam voucher.,Work,Medium,Pending,Future,2026-12-18 11:00,24.85,2026-11-23 14:39:14,
+WORK-07,Code Review: PR #412 Payment Gateway,Verify idempotency keys and error retry handling logic.,Work,High,Completed,Completed,2026-11-20 12:00,-3.11,2026-11-23 14:39:14,2026-11-20 14:39:14
+FIN-01,Pay Monthly Apartment Rent,Wire transfer payment to property management leasing portal.,Finance,Urgent,Pending,Upcoming,2026-11-24 09:00,0.76,2026-11-23 14:39:14,
+FIN-02,Pay Electricity & Utility Bill,Verify monthly meter reading and pay via auto-debit portal.,Finance,High,Pending,Overdue,2026-11-19 23:59,-3.61,2026-11-23 14:39:14,
+FIN-03,Submit Medical Insurance Claim,Upload hospital discharge receipts and prescription invoices.,Finance,Medium,Pending,Upcoming,2026-11-29 17:00,6.1,2026-11-23 14:39:14,
+FIN-04,Quarterly Estimated Tax Filing,Calculate freelance income deductions and file Form 1040-ES.,Finance,High,Pending,Future,2026-12-08 23:59,15.39,2026-11-23 14:39:14,
+FIN-05,Renew Vehicle Auto Insurance,Compare comprehensive quote options and renew policy coverage.,Finance,Medium,Pending,Future,2026-12-23 23:59,30.39,2026-11-23 14:39:14,
+FIN-06,Credit Card Payment Settlement,Clear outstanding statement balance before interest cutoff.,Finance,Urgent,Completed,Completed,2026-11-17 20:00,-5.78,2026-11-23 14:39:14,2026-11-17 14:39:14
+HLTH-01,Annual Dental Cleaning & Checkup,Appointment at Metro Dental Center with Dr. Vance.,Health,High,Pending,Upcoming,2026-11-26 11:30,2.87,2026-11-23 14:39:14,
+HLTH-02,Refill Allergy Prescription Medication,Order 90-day supply of antihistamine from pharmacy app.,Health,Urgent,Pending,Due Today,2026-11-23 18:00,0.14,2026-11-23 14:39:14,
+HLTH-03,Schedule Eye Exam & New Lens Prescription,Annual vision checkup for contact lenses and computer glasses.,Health,Low,Pending,Future,2026-12-07 15:00,14.01,2026-11-23 14:39:14,
+HLTH-04,Cardio Fitness Assessment Test,Resting heart rate check and VO2 max milestone recording.,Health,Low,Pending,Overdue,2026-11-20 08:00,-3.28,2026-11-23 14:39:14,
+HLTH-05,Flu Vaccination Clinic Visit,Walk-in flu shot at university campus health center.,Health,Medium,Completed,Completed,2026-11-16 10:00,-7.2,2026-11-23 14:39:14,2026-11-16 14:39:14
+PERS-01,Renew Passport Book Before Expiration,Submit DS-82 renewal form with new passport photos and fee.,Personal,High,Pending,Future,2027-01-07 16:00,45.05,2026-11-23 14:39:14,
+PERS-02,Car Oil Change & Tire Rotation,"Maintenance service at 45,000 miles milestone.",Personal,Medium,Pending,Upcoming,2026-11-25 09:30,1.78,2026-11-23 14:39:14,
+PERS-03,Pick Up Dry Cleaning Suit,Ticket #8491 at Downtown Cleaners for wedding attire.,Personal,Medium,Pending,Due Today,2026-11-23 19:00,0.18,2026-11-23 14:39:14,
+PERS-04,Buy Birthday Gift for Sarah,Order noise-cancelling headphones and greeting card.,Personal,High,Pending,Upcoming,2026-11-30 14:00,6.97,2026-11-23 14:39:14,
+PERS-05,HVAC Air Filter Replacement,Replace MERV 11 furnace filters for winter heating cycle.,Personal,Low,Pending,Overdue,2026-11-15 12:00,-8.11,2026-11-23 14:39:14,
+PERS-06,Deep Clean Refrigerator & Pantry,Discard expired condiments and organize freezer storage bins.,Personal,Low,Pending,Overdue,2026-11-22 16:00,-0.95,2026-11-23 14:39:14,
+PERS-07,Return Library Books,Return 'Designing Data-Intensive Applications' to library drop-box.,Personal,Low,Completed,Completed,2026-11-13 18:00,-9.86,2026-11-23 14:39:14,2026-11-13 14:39:14
+OTHR-01,Backup Personal Laptop to External SSD,Complete encrypted Time Machine / File History snapshot.,Other,Medium,Pending,Upcoming,2026-11-27 21:00,4.26,2026-11-23 14:39:14,
+OTHR-02,Cancel Streaming Subscription Free Trial,Avoid auto-renewal charge on premium streaming plan.,Other,Urgent,Pending,Upcoming,2026-11-24 12:00,0.89,2026-11-23 14:39:14,
+OTHR-03,Clean Out Storage Locker Unit 4B,Sort donation boxes and move camping gear to garage.,Other,Low,Pending,Future,2026-12-11 10:00,17.8,2026-11-23 14:39:14,
+OTHR-04,Renew Domain Name registration for portfolio,Renew .dev domain on registrar DNS management console.,Other,High,Pending,Future,2026-12-05 23:59,12.39,2026-11-23 14:39:14,
+OTHR-05,Update Home Wi-Fi Router Firmware,Security update patch for WPA3 mesh access points.,Other,Medium,Completed,Completed,2026-11-18 22:00,-4.7,2026-11-23 14:39:14,2026-11-18 14:39:14
+OTHR-06,Donate Winter Coats to Charity Drive,Drop off sorted jackets at community center donation bin.,Other,Low,Completed,Completed,2026-11-11 16:00,-11.95,2026-11-23 14:39:14,2026-11-11 14:39:14

@@ -1,0 +1,38 @@
+id,title,description,due_date,category,priority,status,created_at,completed_at
+ACAD-01,Submit Machine Learning Final Project,Upload Jupyter notebook and 10-page final report to Canvas portal.,2026-11-25 23:59,Academic,Urgent,Pending,2026-11-23 14:46:45,
+ACAD-02,Read Operating Systems Chapter 7,Virtual memory paging algorithms and thrashing mitigation.,2026-11-27 18:00,Academic,Medium,Pending,2026-11-23 14:46:45,
+ACAD-03,CS201 Lab Report 3 Submission,Data structures benchmark writeup on AVL tree rotations.,2026-11-21 23:59,Academic,High,Pending,2026-11-23 14:46:45,
+ACAD-04,Register for Spring Semester Courses,Consult academic advisor and confirm credit load clearance.,2026-12-03 12:00,Academic,High,Pending,2026-11-23 14:46:45,
+ACAD-05,Peer Review Research Paper Draft,Submit annotated feedback on distributed systems consensus protocol.,2026-11-23 20:00,Academic,Urgent,Pending,2026-11-23 14:46:45,
+ACAD-06,Physics Lab Midterm Exam,Covers thermodynamics and wave optics. Review formulas.,2026-11-18 14:00,Academic,High,Completed,2026-11-23 14:46:45,2026-11-18 14:46:45
+WORK-01,Sprint Planning Meeting,Review backlog stories and estimate points for Sprint 24.,2026-11-24 10:00,Work,High,Pending,2026-11-23 14:46:45,
+WORK-02,Deploy API Hotfix to Production,Patch CVE token expiration race condition in auth service.,2026-11-23 16:30,Work,Urgent,Pending,2026-11-23 14:46:45,
+WORK-03,Client Status Presentation,Deliver Q4 performance summary deck to enterprise stakeholders.,2026-11-28 15:00,Work,High,Pending,2026-11-23 14:46:45,
+WORK-04,Architecture Decision Record (ADR) Review,Document event-driven migration architecture using Kafka.,2026-11-22 18:00,Work,Medium,Pending,2026-11-23 14:46:45,
+WORK-05,Submit Weekly Timesheet,Log billable hours across engineering and client sprint boards.,2026-11-26 17:00,Work,Low,Pending,2026-11-23 14:46:45,
+WORK-06,Renew AWS Cloud Certification,Solutions Architect Associate recertification exam voucher.,2026-12-18 11:00,Work,Medium,Pending,2026-11-23 14:46:45,
+WORK-07,Code Review: PR #412 Payment Gateway,Verify idempotency keys and error retry handling logic.,2026-11-20 12:00,Work,High,Completed,2026-11-23 14:46:45,2026-11-20 14:46:45
+FIN-01,Pay Monthly Apartment Rent,Wire transfer payment to property management leasing portal.,2026-11-24 09:00,Finance,Urgent,Pending,2026-11-23 14:46:45,
+FIN-02,Pay Electricity & Utility Bill,Verify monthly meter reading and pay via auto-debit portal.,2026-11-19 23:59,Finance,High,Pending,2026-11-23 14:46:45,
+FIN-03,Submit Medical Insurance Claim,Upload hospital discharge receipts and prescription invoices.,2026-11-29 17:00,Finance,Medium,Pending,2026-11-23 14:46:45,
+FIN-04,Quarterly Estimated Tax Filing,Calculate freelance income deductions and file Form 1040-ES.,2026-12-08 23:59,Finance,High,Pending,2026-11-23 14:46:45,
+FIN-05,Renew Vehicle Auto Insurance,Compare comprehensive quote options and renew policy coverage.,2026-12-23 23:59,Finance,Medium,Pending,2026-11-23 14:46:45,
+FIN-06,Credit Card Payment Settlement,Clear outstanding statement balance before interest cutoff.,2026-11-17 20:00,Finance,Urgent,Completed,2026-11-23 14:46:45,2026-11-17 14:46:45
+HLTH-01,Annual Dental Cleaning & Checkup,Appointment at Metro Dental Center with Dr. Vance.,2026-11-26 11:30,Health,High,Pending,2026-11-23 14:46:45,
+HLTH-02,Refill Allergy Prescription Medication,Order 90-day supply of antihistamine from pharmacy app.,2026-11-23 18:00,Health,Urgent,Pending,2026-11-23 14:46:45,
+HLTH-03,Schedule Eye Exam & New Lens Prescription,Annual vision checkup for contact lenses and computer glasses.,2026-12-07 15:00,Health,Low,Pending,2026-11-23 14:46:45,
+HLTH-04,Cardio Fitness Assessment Test,Resting heart rate check and VO2 max milestone recording.,2026-11-20 08:00,Health,Low,Pending,2026-11-23 14:46:45,
+HLTH-05,Flu Vaccination Clinic Visit,Walk-in flu shot at university campus health center.,2026-11-16 10:00,Health,Medium,Completed,2026-11-23 14:46:45,2026-11-16 14:46:45
+PERS-01,Renew Passport Book Before Expiration,Submit DS-82 renewal form with new passport photos and fee.,2027-01-07 16:00,Personal,High,Pending,2026-11-23 14:46:45,
+PERS-02,Car Oil Change & Tire Rotation,"Maintenance service at 45,000 miles milestone.",2026-11-25 09:30,Personal,Medium,Pending,2026-11-23 14:46:45,
+PERS-03,Pick Up Dry Cleaning Suit,Ticket #8491 at Downtown Cleaners for wedding attire.,2026-11-23 19:00,Personal,Medium,Pending,2026-11-23 14:46:45,
+PERS-04,Buy Birthday Gift for Sarah,Order noise-cancelling headphones and greeting card.,2026-11-30 14:00,Personal,High,Pending,2026-11-23 14:46:45,
+PERS-05,HVAC Air Filter Replacement,Replace MERV 11 furnace filters for winter heating cycle.,2026-11-15 12:00,Personal,Low,Pending,2026-11-23 14:46:45,
+PERS-06,Deep Clean Refrigerator & Pantry,Discard expired condiments and organize freezer storage bins.,2026-11-22 16:00,Personal,Low,Pending,2026-11-23 14:46:45,
+PERS-07,Return Library Books,Return 'Designing Data-Intensive Applications' to library drop-box.,2026-11-13 18:00,Personal,Low,Completed,2026-11-23 14:46:45,2026-11-13 14:46:45
+OTHR-01,Backup Personal Laptop to External SSD,Complete encrypted Time Machine / File History snapshot.,2026-11-27 21:00,Other,Medium,Pending,2026-11-23 14:46:45,
+OTHR-02,Cancel Streaming Subscription Free Trial,Avoid auto-renewal charge on premium streaming plan.,2026-11-24 12:00,Other,Urgent,Pending,2026-11-23 14:46:45,
+OTHR-03,Clean Out Storage Locker Unit 4B,Sort donation boxes and move camping gear to garage.,2026-12-11 10:00,Other,Low,Pending,2026-11-23 14:46:45,
+OTHR-04,Renew Domain Name registration for portfolio,Renew .dev domain on registrar DNS management console.,2026-12-05 23:59,Other,High,Pending,2026-11-23 14:46:45,
+OTHR-05,Update Home Wi-Fi Router Firmware,Security update patch for WPA3 mesh access points.,2026-11-18 22:00,Other,Medium,Completed,2026-11-23 14:46:45,2026-11-18 14:46:45
+OTHR-06,Donate Winter Coats to Charity Drive,Drop off sorted jackets at community center donation bin.,2026-11-11 16:00,Other,Low,Completed,2026-11-23 14:46:45,2026-11-11 14:46:45

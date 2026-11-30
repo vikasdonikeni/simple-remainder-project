@@ -1,0 +1,376 @@
+================================================================================
+SIMPLE REMINDER LIST - SYSTEM AUDIT LOG
+Timestamp: 2026-11-23 14:41:07
+Total Tracked Records: 37
+================================================================================
+
+[001] ID: ACAD-01
+      Title      : Submit Machine Learning Final Project
+      Category   : Academic
+      Priority   : Urgent
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-25 23:59
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Upload Jupyter notebook and 10-page final report to Canvas portal.
+------------------------------------------------------------
+[002] ID: ACAD-02
+      Title      : Read Operating Systems Chapter 7
+      Category   : Academic
+      Priority   : Medium
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-27 18:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Virtual memory paging algorithms and thrashing mitigation.
+------------------------------------------------------------
+[003] ID: ACAD-03
+      Title      : CS201 Lab Report 3 Submission
+      Category   : Academic
+      Priority   : High
+      Status     : Pending (Dynamic: Overdue)
+      Due Date   : 2026-11-21 23:59
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Data structures benchmark writeup on AVL tree rotations.
+------------------------------------------------------------
+[004] ID: ACAD-04
+      Title      : Register for Spring Semester Courses
+      Category   : Academic
+      Priority   : High
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-03 12:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Consult academic advisor and confirm credit load clearance.
+------------------------------------------------------------
+[005] ID: ACAD-05
+      Title      : Peer Review Research Paper Draft
+      Category   : Academic
+      Priority   : Urgent
+      Status     : Pending (Dynamic: Due Today)
+      Due Date   : 2026-11-23 20:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Submit annotated feedback on distributed systems consensus protocol.
+------------------------------------------------------------
+[006] ID: ACAD-06
+      Title      : Physics Lab Midterm Exam
+      Category   : Academic
+      Priority   : High
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-18 14:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-18 14:39:14
+      Notes      : Covers thermodynamics and wave optics. Review formulas.
+------------------------------------------------------------
+[007] ID: WORK-01
+      Title      : Sprint Planning Meeting
+      Category   : Work
+      Priority   : High
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-24 10:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Review backlog stories and estimate points for Sprint 24.
+------------------------------------------------------------
+[008] ID: WORK-02
+      Title      : Deploy API Hotfix to Production
+      Category   : Work
+      Priority   : Urgent
+      Status     : Pending (Dynamic: Due Today)
+      Due Date   : 2026-11-23 16:30
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Patch CVE token expiration race condition in auth service.
+------------------------------------------------------------
+[009] ID: WORK-03
+      Title      : Client Status Presentation
+      Category   : Work
+      Priority   : High
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-28 15:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Deliver Q4 performance summary deck to enterprise stakeholders.
+------------------------------------------------------------
+[010] ID: WORK-04
+      Title      : Architecture Decision Record (ADR) Review
+      Category   : Work
+      Priority   : Medium
+      Status     : Pending (Dynamic: Overdue)
+      Due Date   : 2026-11-22 18:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Document event-driven migration architecture using Kafka.
+------------------------------------------------------------
+[011] ID: WORK-05
+      Title      : Submit Weekly Timesheet
+      Category   : Work
+      Priority   : Low
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-26 17:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Log billable hours across engineering and client sprint boards.
+------------------------------------------------------------
+[012] ID: WORK-06
+      Title      : Renew AWS Cloud Certification
+      Category   : Work
+      Priority   : Medium
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-18 11:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Solutions Architect Associate recertification exam voucher.
+------------------------------------------------------------
+[013] ID: WORK-07
+      Title      : Code Review: PR #412 Payment Gateway
+      Category   : Work
+      Priority   : High
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-20 12:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-20 14:39:14
+      Notes      : Verify idempotency keys and error retry handling logic.
+------------------------------------------------------------
+[014] ID: FIN-01
+      Title      : Pay Monthly Apartment Rent
+      Category   : Finance
+      Priority   : Urgent
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-24 09:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Wire transfer payment to property management leasing portal.
+------------------------------------------------------------
+[015] ID: FIN-02
+      Title      : Pay Electricity & Utility Bill
+      Category   : Finance
+      Priority   : High
+      Status     : Pending (Dynamic: Overdue)
+      Due Date   : 2026-11-19 23:59
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Verify monthly meter reading and pay via auto-debit portal.
+------------------------------------------------------------
+[016] ID: FIN-03
+      Title      : Submit Medical Insurance Claim
+      Category   : Finance
+      Priority   : Medium
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-29 17:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Upload hospital discharge receipts and prescription invoices.
+------------------------------------------------------------
+[017] ID: FIN-04
+      Title      : Quarterly Estimated Tax Filing
+      Category   : Finance
+      Priority   : High
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-08 23:59
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Calculate freelance income deductions and file Form 1040-ES.
+------------------------------------------------------------
+[018] ID: FIN-05
+      Title      : Renew Vehicle Auto Insurance
+      Category   : Finance
+      Priority   : Medium
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-23 23:59
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Compare comprehensive quote options and renew policy coverage.
+------------------------------------------------------------
+[019] ID: FIN-06
+      Title      : Credit Card Payment Settlement
+      Category   : Finance
+      Priority   : Urgent
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-17 20:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-17 14:39:14
+      Notes      : Clear outstanding statement balance before interest cutoff.
+------------------------------------------------------------
+[020] ID: HLTH-01
+      Title      : Annual Dental Cleaning & Checkup
+      Category   : Health
+      Priority   : High
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-26 11:30
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Appointment at Metro Dental Center with Dr. Vance.
+------------------------------------------------------------
+[021] ID: HLTH-02
+      Title      : Refill Allergy Prescription Medication
+      Category   : Health
+      Priority   : Urgent
+      Status     : Pending (Dynamic: Due Today)
+      Due Date   : 2026-11-23 18:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Order 90-day supply of antihistamine from pharmacy app.
+------------------------------------------------------------
+[022] ID: HLTH-03
+      Title      : Schedule Eye Exam & New Lens Prescription
+      Category   : Health
+      Priority   : Low
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-07 15:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Annual vision checkup for contact lenses and computer glasses.
+------------------------------------------------------------
+[023] ID: HLTH-04
+      Title      : Cardio Fitness Assessment Test
+      Category   : Health
+      Priority   : Low
+      Status     : Pending (Dynamic: Overdue)
+      Due Date   : 2026-11-20 08:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Resting heart rate check and VO2 max milestone recording.
+------------------------------------------------------------
+[024] ID: HLTH-05
+      Title      : Flu Vaccination Clinic Visit
+      Category   : Health
+      Priority   : Medium
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-16 10:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-16 14:39:14
+      Notes      : Walk-in flu shot at university campus health center.
+------------------------------------------------------------
+[025] ID: PERS-01
+      Title      : Renew Passport Book Before Expiration
+      Category   : Personal
+      Priority   : High
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2027-01-07 16:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Submit DS-82 renewal form with new passport photos and fee.
+------------------------------------------------------------
+[026] ID: PERS-02
+      Title      : Car Oil Change & Tire Rotation
+      Category   : Personal
+      Priority   : Medium
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-25 09:30
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Maintenance service at 45,000 miles milestone.
+------------------------------------------------------------
+[027] ID: PERS-03
+      Title      : Pick Up Dry Cleaning Suit
+      Category   : Personal
+      Priority   : Medium
+      Status     : Pending (Dynamic: Due Today)
+      Due Date   : 2026-11-23 19:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Ticket #8491 at Downtown Cleaners for wedding attire.
+------------------------------------------------------------
+[028] ID: PERS-04
+      Title      : Buy Birthday Gift for Sarah
+      Category   : Personal
+      Priority   : High
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-30 14:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Order noise-cancelling headphones and greeting card.
+------------------------------------------------------------
+[029] ID: PERS-05
+      Title      : HVAC Air Filter Replacement
+      Category   : Personal
+      Priority   : Low
+      Status     : Pending (Dynamic: Overdue)
+      Due Date   : 2026-11-15 12:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Replace MERV 11 furnace filters for winter heating cycle.
+------------------------------------------------------------
+[030] ID: PERS-06
+      Title      : Deep Clean Refrigerator & Pantry
+      Category   : Personal
+      Priority   : Low
+      Status     : Pending (Dynamic: Overdue)
+      Due Date   : 2026-11-22 16:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Discard expired condiments and organize freezer storage bins.
+------------------------------------------------------------
+[031] ID: PERS-07
+      Title      : Return Library Books
+      Category   : Personal
+      Priority   : Low
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-13 18:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-13 14:39:14
+      Notes      : Return 'Designing Data-Intensive Applications' to library drop-box.
+------------------------------------------------------------
+[032] ID: OTHR-01
+      Title      : Backup Personal Laptop to External SSD
+      Category   : Other
+      Priority   : Medium
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-27 21:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Complete encrypted Time Machine / File History snapshot.
+------------------------------------------------------------
+[033] ID: OTHR-02
+      Title      : Cancel Streaming Subscription Free Trial
+      Category   : Other
+      Priority   : Urgent
+      Status     : Pending (Dynamic: Upcoming)
+      Due Date   : 2026-11-24 12:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Avoid auto-renewal charge on premium streaming plan.
+------------------------------------------------------------
+[034] ID: OTHR-03
+      Title      : Clean Out Storage Locker Unit 4B
+      Category   : Other
+      Priority   : Low
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-11 10:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Sort donation boxes and move camping gear to garage.
+------------------------------------------------------------
+[035] ID: OTHR-04
+      Title      : Renew Domain Name registration for portfolio
+      Category   : Other
+      Priority   : High
+      Status     : Pending (Dynamic: Future)
+      Due Date   : 2026-12-05 23:59
+      Created At : 2026-11-23 14:39:14
+      Resolved At: N/A
+      Notes      : Renew .dev domain on registrar DNS management console.
+------------------------------------------------------------
+[036] ID: OTHR-05
+      Title      : Update Home Wi-Fi Router Firmware
+      Category   : Other
+      Priority   : Medium
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-18 22:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-18 14:39:14
+      Notes      : Security update patch for WPA3 mesh access points.
+------------------------------------------------------------
+[037] ID: OTHR-06
+      Title      : Donate Winter Coats to Charity Drive
+      Category   : Other
+      Priority   : Low
+      Status     : Completed (Dynamic: Completed)
+      Due Date   : 2026-11-11 16:00
+      Created At : 2026-11-23 14:39:14
+      Resolved At: 2026-11-11 14:39:14
+      Notes      : Drop off sorted jackets at community center donation bin.
+------------------------------------------------------------
